@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantas Sílabas Tem?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><div style="padding:10px"><a href="../index.html">⬅ Voltar ao Portfólio</a></div>
+
+    <header>
+        <h1>Quantas Sílabas Tem?</h1>
+        <p>Escolha uma cor na paleta e pinte a quantidade correta de sílabas!</p>
+        
+        <div class="student-info">
+            <div class="info-field">
+                NOME: <input type="text" id="student-name" placeholder="Digite seu nome completo...">
+            </div>
+            <div class="info-field">
+                DATA: <input type="text" id="activity-date" placeholder="DD/MM/AAAA">
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <div class="palette-container">
+            <h3>Paleta de Cores</h3>
+            <div class="color-box" style="background-color: #ff7675;" onclick="selectColor(this, '#ff7675')"></div>
+            <div class="color-box" style="background-color: #74b9ff;" onclick="selectColor(this, '#74b9ff')"></div>
+            <div class="color-box" style="background-color: #55efc4;" onclick="selectColor(this, '#55efc4')"></div>
+            <div class="color-box" style="background-color: #ffeaa7;" onclick="selectColor(this, '#ffeaa7')"></div>
+        </div>
+
+        <div class="grid-container" id="exercise-grid">
+            <!-- Gerado dinamicamente via JS -->
+        </div>
+    </div>
+
+    <div class="controls">
+        <button class="btn-finish" onclick="checkResults()">FINALIZAR ATIVIDADE</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

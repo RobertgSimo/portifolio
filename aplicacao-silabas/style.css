@@ -1,0 +1,222 @@
+:root {
+    --primary-color: #f39c12;
+    --bg-color: #f4f7f6;
+    --card-bg: #ffffff;
+    --text-color: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+header h1 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.student-info {
+    background: var(--card-bg);
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 2px solid #ddd;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+.info-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+.info-field input {
+    flex-grow: 1;
+    border: none;
+    border-bottom: 2px dotted #999;
+    padding: 4px 8px;
+    font-size: 1.1rem;
+    background: transparent;
+    outline: none;
+    color: #2c3e50;
+}
+
+.info-field input:focus {
+    border-bottom-color: var(--primary-color);
+}
+
+.main-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    max-width: 1100px;
+    width: 100%;
+    justify-content: center;
+}
+
+.palette-container {
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    min-width: 100px;
+    height: fit-content;
+}
+
+.palette-container h3 {
+    font-size: 0.9rem;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.color-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: transform 0.2s;
+}
+
+.color-box:hover {
+    transform: scale(1.1);
+}
+
+.color-box.selected {
+    border-color: #333;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    flex-grow: 1;
+}
+
+.card {
+    background: var(--card-bg);
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card emoji {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.word {
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid #ddd;
+}
+
+.number-btn {
+    background: none;
+    border: 1px solid #ddd;
+    padding: 12px 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.number-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.controls {
+    margin-top: 30px;
+    text-align: center;
+    width: 100%;
+}
+
+.btn-finish {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+    transition: all 0.2s;
+}
+
+.btn-finish:hover {
+    background-color: #27ae60;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .main-container {
+        flex-direction: column;
+    }
+    .palette-container {
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+    }
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}

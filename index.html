@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio | Robert Gabriel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="logo">&lt;/&gt; Robert <span>Gabriel</span></div>
+
+    <nav class="menu">
+      <a href="#sobre">Sobre Mim</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section class="hero" id="sobre">
+      <aside class="perfil-card">
+        <img src="img/robert.png" alt="Foto de Robert Gabriel" class="foto-perfil">
+
+        <h1>Robert Simo</h1>
+        <h3>Estudante de ADS</h3>
+
+        <p class="resumo">
+          Apaixonado por tecnologia, desenvolvimento de software e inovação.
+        </p>
+
+        <div class="linha"></div>
+
+        <div class="contatos">
+          <h3>Informações de Contato</h3>
+          <p><span>📧</span> 80robertsimo@gmail.com</p>
+          <p><span>📱</span> (69) 99356-2502</p>
+          <p><span>📍</span> Ariquemes, RO - Brasil</p>
+          <p><span>💼</span> linkedin.com/in/robertsimo80</p>
+          <p><span>🐱</span> github.com/RobertgSimo</p>
+        </div>
+      </aside>
+
+      <section class="sobre-card">
+        <h2>Sobre Mim</h2>
+
+        <p>
+          Sou estudante de <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong>,
+          com interesse em desenvolvimento web, tecnologia e criação de soluções digitais.
+          Busco evoluir constantemente meus conhecimentos em programação, lógica e boas
+          práticas no desenvolvimento de sistemas.
+        </p>
+
+        <p>
+          Atualmente trabalho na <strong>Coca-Cola</strong>, experiência que contribui para
+          meu crescimento profissional, desenvolvendo responsabilidade, organização,
+          comunicação, trabalho em equipe e foco em resultados.
+        </p>
+
+        <p>
+          Além da área tecnológica, pratico <strong>futebol</strong> e <strong>vôlei</strong>,
+          esportes que fortalecem minha disciplina, liderança, colaboração e capacidade
+          de lidar com desafios.
+        </p>
+
+        <p>
+          Meu objetivo é construir uma carreira sólida na tecnologia, participando de
+          projetos inovadores e contribuindo com soluções que gerem impacto positivo para
+          pessoas e organizações.
+        </p>
+
+        <h2 id="habilidades">Habilidades</h2>
+
+        <div class="cards-habilidades">
+          <div class="skill">💻 <span>HTML</span></div>
+          <div class="skill">🎨 <span>CSS</span></div>
+          <div class="skill">⚡ <span>JavaScript</span></div>
+          <div class="skill">🐍 <span>Python</span></div>
+          <div class="skill">🗄️ <span>Banco de Dados</span></div>
+        </div>
+
+        <h2>Interesses</h2>
+
+        <div class="cards-habilidades">
+          <div class="skill">🌐 <span>Desenvolvimento Web</span></div>
+          <div class="skill">🚀 <span>Tecnologia</span></div>
+          <div class="skill">⚽ <span>Futebol</span></div>
+          <div class="skill">🏐 <span>Vôlei</span></div>
+        </div>
+      </section>
+    </section>
+
+    <section class="formulario" id="contato">
+      <h2>Entre em Contato</h2>
+      <p class="subtitulo">Preencha o formulário abaixo. O envio de e-mail não foi implementado.</p>
+
+      <form id="formContato">
+        <div class="grupo">
+          <label for="nome">Nome *</label>
+          <input type="text" id="nome" placeholder="Digite seu nome">
+          <small></small>
+        </div>
+
+        <div class="grupo">
+          <label for="data">Data *</label>
+          <input type="date" id="data">
+          <small></small>
+        </div>
+
+        <div class="grupo">
+          <label for="idade">Idade *</label>
+          <input type="number" id="idade" placeholder="Digite sua idade">
+          <small></small>
+        </div>
+
+        <div class="grupo">
+          <label>Motivo do contato *</label>
+          <div class="opcoes">
+            <label><input type="radio" name="motivo" value="Amizade"> Amizade</label>
+            <label><input type="radio" name="motivo" value="Trabalho"> Trabalho</label>
+            <label><input type="radio" name="motivo" value="Estudo"> Estudo</label>
+          </div>
+          <small id="erroMotivo"></small>
+        </div>
+
+        <div class="grupo">
+          <label>Áreas de interesse *</label>
+          <div class="opcoes">
+            <label><input type="checkbox" name="interesse" value="Programação"> Programação</label>
+            <label><input type="checkbox" name="interesse" value="Esportes"> Esportes</label>
+            <label><input type="checkbox" name="interesse" value="Tecnologia"> Tecnologia</label>
+            <label><input type="checkbox" name="interesse" value="Outros"> Outros</label>
+          </div>
+          <small id="erroInteresse"></small>
+        </div>
+
+        <div class="grupo">
+          <label for="assunto">Assunto *</label>
+          <select id="assunto">
+            <option value="">Selecione uma opção</option>
+            <option value="Projeto">Projeto</option>
+            <option value="Dúvida">Dúvida</option>
+            <option value="Oportunidade">Oportunidade</option>
+            <option value="Parceria">Parceria</option>
+          </select>
+          <small></small>
+        </div>
+
+        <div class="grupo grupo-mensagem">
+          <label for="mensagem">Mensagem *</label>
+          <textarea id="mensagem" placeholder="Digite sua mensagem..."></textarea>
+          <small></small>
+        </div>
+
+        <button type="submit">Enviar Mensagem</button>
+        <p id="sucesso"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>"Disciplina, foco e constância transformam objetivos em conquistas."</p>
+    <p>© 2026 Robert Gabriel Simo Gutierrez</p>
+  </footer>
+
+  <script src="script.js"></script>
+<div style="text-align:center;margin:20px;"><a href="aplicacao-silabas/index.html">🎓 Aplicação Educativa - Sílabas</a></div>
+</body>
+</html>

@@ -1,0 +1,413 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(34, 197, 94, 0.25), transparent 35%),
+    linear-gradient(135deg, #001f12, #052e16, #064e3b);
+  color: white;
+  min-height: 100vh;
+}
+
+.cabecalho {
+  width: 100%;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(74, 222, 128, 0.35);
+  background: rgba(0, 0, 0, 0.25);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo span,
+strong {
+  color: #4ade80;
+}
+
+.menu {
+  display: flex;
+  gap: 35px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+}
+
+.menu a::after {
+  content: "";
+  width: 0;
+  height: 2px;
+  background: #4ade80;
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  transition: 0.3s;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+.container {
+  width: 92%;
+  max-width: 1250px;
+  margin: 30px auto;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  gap: 30px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(74, 222, 128, 0.45);
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.35);
+}
+
+.perfil-card {
+  text-align: center;
+  padding: 10px 30px 10px 10px;
+  border-right: 1px solid rgba(74, 222, 128, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.foto-perfil {
+  width: 270px;
+  height: 270px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 5px solid #4ade80;
+  box-shadow: 0 0 35px rgba(74, 222, 128, 0.8);
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.foto-perfil:hover {
+  transform: scale(1.04);
+}
+
+.perfil-card h1 {
+  font-size: 42px;
+  margin-bottom: 5px;
+}
+
+.perfil-card h3,
+.sobre-card h2,
+.formulario h2 {
+  color: #4ade80;
+}
+
+.resumo {
+  margin-top: 14px;
+  line-height: 1.7;
+  max-width: 360px;
+}
+
+.linha {
+  width: 100px;
+  height: 3px;
+  background: #4ade80;
+  margin: 25px auto;
+  border-radius: 10px;
+}
+
+.contatos {
+  width: 100%;
+  text-align: left;
+}
+
+.contatos h3 {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.contatos p {
+  margin: 14px 0;
+  line-height: 1.5;
+}
+
+.contatos span {
+  display: inline-block;
+  width: 28px;
+}
+
+.sobre-card {
+  padding: 20px 10px;
+}
+
+.sobre-card h2 {
+  font-size: 30px;
+  margin: 10px 0 18px;
+}
+
+.sobre-card p {
+  line-height: 1.8;
+  margin-bottom: 18px;
+  font-size: 17px;
+}
+
+.cards-habilidades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 18px 0 35px;
+}
+
+.skill {
+  border: 1px solid rgba(74, 222, 128, 0.45);
+  padding: 15px 18px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.28);
+  min-width: 120px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 18px rgba(74, 222, 128, 0.45);
+}
+
+.skill span {
+  font-weight: bold;
+}
+
+.formulario {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(74, 222, 128, 0.45);
+  border-radius: 18px;
+  padding: 35px;
+  text-align: center;
+}
+
+.formulario h2 {
+  font-size: 34px;
+}
+
+.subtitulo {
+  margin: 15px 0 25px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 40px;
+  text-align: left;
+}
+
+.grupo {
+  display: flex;
+  flex-direction: column;
+}
+
+.grupo label {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(74, 222, 128, 0.55);
+  background: #022c22;
+  color: white;
+  outline: none;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #4ade80;
+  box-shadow: 0 0 12px rgba(74, 222, 128, 0.35);
+}
+
+textarea {
+  height: 130px;
+  resize: none;
+}
+
+.opcoes {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.opcoes label {
+  font-weight: normal;
+}
+
+.grupo-mensagem {
+  grid-row: span 2;
+}
+
+small {
+  color: #ff8a8a;
+  margin-top: 6px;
+  min-height: 18px;
+}
+
+button {
+  grid-column: 1 / 3;
+  width: 260px;
+  margin: 10px auto 0;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 20px rgba(74, 222, 128, 0.55);
+}
+
+#sucesso {
+  grid-column: 1 / 3;
+  color: #4ade80;
+  text-align: center;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  border-top: 1px solid rgba(74, 222, 128, 0.35);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+footer p:first-child {
+  color: #4ade80;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+/* Tela 1: notebook/tablet */
+@media (max-width: 1000px) {
+  .cabecalho {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .perfil-card {
+    border-right: none;
+    border-bottom: 1px solid rgba(74, 222, 128, 0.35);
+    padding: 10px 0 30px;
+  }
+
+  .contatos {
+    max-width: 500px;
+    text-align: center;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .grupo-mensagem {
+    grid-row: auto;
+  }
+
+  button,
+  #sucesso {
+    grid-column: 1;
+  }
+}
+
+/* Tela 2: celular */
+@media (max-width: 650px) {
+  .menu {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .container {
+    width: 95%;
+  }
+
+  .hero,
+  .formulario {
+    padding: 20px;
+  }
+
+  .foto-perfil {
+    width: 220px;
+    height: 220px;
+  }
+
+  .perfil-card h1 {
+    font-size: 32px;
+  }
+
+  .sobre-card h2,
+  .formulario h2 {
+    font-size: 26px;
+    text-align: center;
+  }
+
+  .cards-habilidades {
+    justify-content: center;
+  }
+
+  .opcoes {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+/* Tela 3: telas grandes */
+@media (min-width: 1300px) {
+  .hero {
+    grid-template-columns: 35% 65%;
+  }
+
+  .foto-perfil {
+    width: 290px;
+    height: 290px;
+  }
+
+  .perfil-card h1 {
+    font-size: 46px;
+  }
+}
